@@ -1,0 +1,1 @@
+Cricsheet match data is downloaded on demand by the app. No fictional/demo player rows are bundled. See README.md for coverage and limitations.
