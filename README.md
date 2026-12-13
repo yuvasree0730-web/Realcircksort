@@ -23,8 +23,6 @@ CricRank calculates statistics from the deliveries available in the selected Cri
 - Grouped tabular records for player statistics
 - Six custom sorting algorithms implemented in `algorithms.py`
 
-### Academic project
-**Subject:** Data Structures  
-**Language:** Python  
+
 **Interface:** Streamlit  
 **Domain:** Cricket analytics
